@@ -1,7 +1,8 @@
 {
   "dependencies": {
     "axios": "^1.8.4",
+    "bson": "^7.3.4",
     "dotenv": "^16.4.7",
-    "mongodb": "^6.15.0"
+    "mongodb": "^7.10.0"
   }
 }
